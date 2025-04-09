@@ -1,1 +1,1 @@
-![Devout Tech Consultants Software Development Company](https://devouttechconsultants.com/wp-content/themes/devout/images/devout-tech-logo.webp)
+![Software Development Company](https://media.licdn.com/dms/image/v2/D4E12AQG4ZpgMnQpyCA/article-cover_image-shrink_720_1280/article-cover_image-shrink_720_1280/0/1731259116699?e=1749686400&v=beta&t=2IJjzwVE0Tw6gofG_ZQosBYkbA4DBg0BE3LM19mcUdA)
